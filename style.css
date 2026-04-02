@@ -1,0 +1,226 @@
+:root {
+    --primary: #4A90E2;
+    --secondary: #333;
+    --bg: #f4f6f8;
+    --white: #fff;
+    --card-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+    color: var(--secondary);
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    border-bottom: 5px solid #357ABD;
+}
+
+.header-box {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: white;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 2rem auto 2rem;
+            box-shadow: 0 10px 30px rgba(67, 97, 238, 0.3);
+        }
+
+
+a, a:visited, a:active, a:hover, a:focus {
+    text-decoration: none !important;
+}
+
+.container_1 {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    color: var(--primary);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.btn-add_1, .btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-add_1 {
+    background: var(--primary);
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+.btn-add:hover {
+    background: #357ABD;
+}
+
+.btn-back {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-back:hover {
+    background: #5a6268;
+}
+
+.btn-secondary {
+            background-color: var(--accent);
+            border-color: var(--accent);
+            color: #fff;
+        }
+
+        .btn-secondary:hover {
+            background-color: #3dbadd;
+            border-color: #3dbadd;
+        }
+
+        .role-specific {
+            display: none;
+        }
+
+.table_1 {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th, td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #ddd;
+}
+
+thead {
+    background: #e9ecef;
+}
+
+.btn-action {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.9rem;
+    border-radius: 6px;
+}
+
+.btn-warning {
+    background: #ffc107;
+    border: none;
+    color: #212529;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+    color: white;
+}
+
+/* Apparence de base des boutons */
+.feature-icon {
+    background-color: #f8f9fa; /* Couleur de fond par défaut */
+    border: 1px solid #ddd; /* Bordure légère */
+    border-radius: 8px; /* Coins arrondis */
+    color: #0d6efd; /* Couleur du texte (primary) */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transition pour l'effet hover */
+}
+
+/* Effet hover (même que la classe card) */
+.feature-icon:hover {
+    transform: translateY(-5px); /* Légère élévation */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Ombre */
+    background-color: #e9ecef; /* Couleur de fond légèrement plus claire */
+    text-decoration: none; /* Supprime la décoration du texte */
+}
+
+/* Centrer le texte et ajuster la taille */
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    width: 150px;
+    height: 150px;
+}
+
+.icon-title {
+    font-size: 2.5rem; /* Ajuste la taille pour qu'elle corresponde au h1 */
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.btn-warning:hover { background: #e0a800; }
+.btn-danger:hover { background: #c82333; }
+
+#calendar {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.fc-toolbar-title {
+    color: #1e3a8a;
+}
+
+.fc-button-primary {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.fc-event {
+    background-color: #6366f1;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+        .stat-card {
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 8px 20px rgba(67, 97, 238, 0.1);
+            padding: 2rem;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(67, 97, 238, 0.2);
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .table thead {
+            background: var(--primary);
+            color: white;
+        }
